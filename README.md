@@ -1,4 +1,4 @@
-# Hi 👋, I'm Aysel Həsənova
+# Hi 👋, I'm Aysel Hasanova
 
 ###  Data Analyst | Frontend Developer
 
